@@ -1,20 +1,21 @@
 {
- "name": "empyrical",
- "package": "empyrical",
- "version": "1.0.0",
- "title": "مكتبة empyrical للغة APL",
- "description": "إحصاءات الأداء والمخاطر المالية بأسماء عربية: أقصى تراجع، وألفا، وتجميع العوائد.",
- "entry": "empyrical_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "empyrical"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "empyrical"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-empyrical"
+  "name": "empyrical",
+  "package": "empyrical",
+  "version": "1.0.0",
+  "title": "مكتبة empyrical للغة APL",
+  "description": "إحصاءات الأداء والمخاطر المالية بأسماء عربية: أقصى تراجع، وألفا، وتجميع العوائد.",
+  "entry": "empyrical_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "empyrical",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "empyrical"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-empyrical"
 }
